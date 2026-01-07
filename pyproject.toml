@@ -1,0 +1,30 @@
+[project]
+name = "intrinsic-py"
+version = "0.1.0"
+description = "A Python library for value investing analysis based on financial data"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "IntrinsicPy Team"}
+]
+keywords = ["finance", "value-investing", "stock-analysis", "valuation"]
+
+dependencies = [
+    "akshare>=1.10.0",
+    "pandas>=1.3.0",
+    "numpy>=1.20.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["intrinsic_py*"]
